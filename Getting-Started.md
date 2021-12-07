@@ -13,7 +13,7 @@ This mod works for most people, but it is known to cause severe FPS lag on some 
 This mod adds some fun new animations to all sorts of stuff in the game. But it might cause some lag for some people. While this is unlikely, I've included it in this list.
 
 - Better Biome Blend (default: enabled):
-This mod will come enabled, but the biome blend radius will be set to default 5x5. You can increase it all the way to 29x29 which looks quite nice.
+This mod will come enabled, but the biome blend radius will be set to default 5x5. You can increase it all the way to 29x29 which looks quite nice. Halogen sets the max at 7x7, so to set it higher you must remove Halogen (temporarily to access the vanilla video settings menu).
 
 - Dynamic Surroundings (default: enabled):
 Improved the visual (and audio) look and feel of the game. Uses a *lot* of particles for rendering things. Disable this mod if you are having issues with FPS to remove the particles.
