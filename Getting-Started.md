@@ -32,3 +32,20 @@ Other mods that are safe to disable are listed below. You can disable any of the
 - Nicephore: Easily access your screenshots in game.
 - Presence Footsteps: Renders foot prints and changes some sounds.
 - Windowed Fullscreen: Turns fullscreen into a borderless fullscreen window. Some people do not like this.
+
+
+### Java Performance (CurseForge)
+Minecraft for 1.16.5 ships an older version of Java that lacks performance and security improvements. The OldJavaWarning mod will tell you that your version of Java is out of date and you need to update it. You might even have a newer version of Java installed on your computer. But if you don't, make sure to do that here:
+
+https://www.java.com/en/download/manual.jsp
+
+You have to make sure your Launcher knows how to use this version of Java. Using CurseForge, this is pretty simple. You need to open the Launcher settings, navigate to Minecraft settings, scroll to the bottom, and input the Java args shown below.
+
+Additional Java Arguments:
+```
+-version:1.8+ -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=50 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15
+```
+
+![Open CurseForge Settings Menu](https://drive.google.com/uc?export=view&id=1o-GVK2hCNtHyWO2m0JFZ5C1zxdXX-bho)
+
+![Add JVM Arguments](https://drive.google.com/uc?export=view&id=1ZeX2ZStLRtfdS3TpnZLvisv9bJS0jaLc)
